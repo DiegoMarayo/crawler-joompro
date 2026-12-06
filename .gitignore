@@ -1,0 +1,25 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+
+# Perfil do navegador
+ChromeBotProfile/
+
+# Resultados gerados
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
